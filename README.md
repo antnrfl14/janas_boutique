@@ -4,7 +4,7 @@
 3. Open XAMPP and start **Apache** and **MySQL**.
 4. Go to `http://localhost/phpmyadmin`.
 5. Create a new database named `janas_boutique_db`.
-6. Click the **Import** tab, choose the `IM101_TeamName_Database.sql` file included in this repo, and click **Import**.
+6. Click the **Import** tab, choose the `IM101_Byte&Thread.sql` file included in this repo, and click **Import**.
 7. Open your browser and go to `http://localhost/janas_boutique/`.
 
 ## Test Accounts
